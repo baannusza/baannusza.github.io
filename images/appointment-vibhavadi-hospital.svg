@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100">
+  <g id="Group_1011" data-name="Group 1011" transform="translate(9211 23088)">
+    <rect id="Rectangle_873" data-name="Rectangle 873" width="100" height="100" transform="translate(-9211 -23088)" fill="none"/>
+    <g id="Group_1010" data-name="Group 1010" transform="translate(0 -3.633)">
+      <path id="Path_2341" data-name="Path 2341" d="M165.137,226.071a16.575,16.575,0,0,1-23.469,0A24.925,24.925,0,0,0,128.5,248.03v17.09a2.93,2.93,0,0,0,2.93,2.93h43.945a2.93,2.93,0,0,0,2.93-2.93V248.03a24.924,24.924,0,0,0-13.168-21.959ZM159.262,249.1h-2.93v2.93a2.93,2.93,0,0,1-5.859,0V249.1h-2.93a2.93,2.93,0,0,1,0-5.859h2.93v-2.93a2.93,2.93,0,0,1,5.859,0v2.93h2.93a2.93,2.93,0,1,1,0,5.859Z" transform="translate(-9314.402 -23269.783)" fill="#00ab4e"/>
+      <path id="Path_2344" data-name="Path 2344" d="M405.9,236.716a14.6,14.6,0,0,1-13.664,4.454A30.69,30.69,0,0,1,396.39,256.6v13.184H412.7a2.93,2.93,0,0,0,2.93-2.93v-12.7A20.512,20.512,0,0,0,405.9,236.716Z" transform="translate(-9526.628 -23278.35)" fill="#00ab4e"/>
+      <path id="Path_2345" data-name="Path 2345" d="M9.728,236.716A20.512,20.512,0,0,0,0,254.154v12.7a2.93,2.93,0,0,0,2.93,2.93H19.238V256.6a30.69,30.69,0,0,1,4.153-15.426,14.6,14.6,0,0,1-13.664-4.454Z" transform="translate(-9211 -23278.35)" fill="#00ab4e"/>
+      <circle id="Ellipse_101" data-name="Ellipse 101" cx="11" cy="11" r="11" transform="translate(-9172 -23067)" fill="#00ab4e"/>
+      <circle id="Ellipse_102" data-name="Ellipse 102" cx="8.5" cy="8.5" r="8.5" transform="translate(-9140 -23059)" fill="#00ab4e"/>
+      <circle id="Ellipse_103" data-name="Ellipse 103" cx="8.5" cy="8.5" r="8.5" transform="translate(-9199 -23059)" fill="#00ab4e"/>
+    </g>
+  </g>
+</svg>
